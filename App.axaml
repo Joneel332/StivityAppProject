@@ -1,0 +1,93 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Stivity.App"
+             RequestedThemeVariant="Light">
+    <Application.Styles>
+        <FluentTheme />
+        <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml"/>
+
+        <!-- Workspace Cards -->
+        <Style Selector="Border.ZoomCard">
+            <Setter Property="RenderTransform" Value="scale(1)" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.16" />
+                    <BoxShadowsTransition Property="BoxShadow" Duration="0:0:0.16" />
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="Border.ZoomCard:pointerover">
+            <Setter Property="RenderTransform" Value="scale(1.015)" />
+            <Setter Property="BoxShadow" Value="0 10 24 0 #264A0E17" />
+        </Style>
+
+        <!-- Hub Selection Cards with Transferable Outer Glow -->
+        <Style Selector="Border.HubCard">
+            <Setter Property="Background" Value="White" />
+            <Setter Property="BorderBrush" Value="#D8DDE3" />
+            <Setter Property="BorderThickness" Value="1.2" />
+            <Setter Property="CornerRadius" Value="16" />
+            <Setter Property="RenderTransform" Value="scale(1)" />
+            <Setter Property="BoxShadow" Value="0 2 8 0 #0A000000" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.18" />
+                    <BoxShadowsTransition Property="BoxShadow" Duration="0:0:0.18" />
+                </Transitions>
+            </Setter>
+        </Style>
+
+        <Style Selector="Border.HubCard.ActiveGlow">
+            <Setter Property="BorderBrush" Value="#B9A6AA" />
+            <Setter Property="BorderThickness" Value="1.5" />
+            <Setter Property="RenderTransform" Value="scale(1.045)" />
+            <Setter Property="BoxShadow" Value="0 14 34 4 #4A5A1824, 0 0 22 2 #387A2433" />
+        </Style>
+        <Style Selector="ComboBoxItem">
+            <Setter Property="MinHeight" Value="28" />
+            <Setter Property="Padding" Value="10,4" />
+            <Setter Property="FontSize" Value="13" />
+        </Style>
+        <!-- Easy-to-Grab Color Sliders -->
+        <Style Selector="Slider.ColorSlider">
+            <Setter Property="MinHeight" Value="32" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+        <Style Selector="Slider.ColorSlider /template/ Thumb">
+            <Setter Property="Width" Value="20" />
+            <Setter Property="Height" Value="20" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="BorderBrush" Value="White" />
+            <Setter Property="BorderThickness" Value="2.5" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+        <Style Selector="Slider.RedSlider">
+            <Setter Property="Foreground" Value="#D63344" />
+        </Style>
+        <Style Selector="Slider.RedSlider /template/ Thumb">
+            <Setter Property="Background" Value="#D63344" />
+        </Style>
+        <Style Selector="Slider.GreenSlider">
+            <Setter Property="Foreground" Value="#2E8B47" />
+        </Style>
+        <Style Selector="Slider.GreenSlider /template/ Thumb">
+            <Setter Property="Background" Value="#2E8B47" />
+        </Style>
+        <Style Selector="Slider.BlueSlider">
+            <Setter Property="Foreground" Value="#2563EB" />
+        </Style>
+        <Style Selector="Slider.BlueSlider /template/ Thumb">
+            <Setter Property="Background" Value="#2563EB" />
+        </Style>
+        <!-- Maroon Header DataGrid Style -->
+        <Style Selector="DataGrid.MaroonHeaderGrid DataGridColumnHeader">
+            <Setter Property="Background" Value="#460D14" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="FontSize" Value="13.5" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="Padding" Value="10,8" />
+        </Style>
+    </Application.Styles>
+</Application>

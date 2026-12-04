@@ -1,0 +1,264 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Stivity.Views.LoginWindow"
+        Title="Stivity - Student Login"
+        Width="916" Height="548"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False"
+        SystemDecorations="None"
+        ExtendClientAreaToDecorationsHint="True"
+        ExtendClientAreaChromeHints="NoChrome"
+        TransparencyLevelHint="Transparent"
+        Background="Transparent">
+    <Border CornerRadius="14"
+            ClipToBounds="True"
+            Background="White"
+            BorderBrush="#D0D5DC"
+            BorderThickness="1">
+        <Grid ColumnDefinitions="458,*">
+            <!-- LEFT MAROON BRAND PANEL -->
+            <Border Grid.Column="0" Background="#5A101D" ClipToBounds="True"
+                    PointerPressed="WindowDragArea_PointerPressed">
+                <Grid>
+                    <!-- Subtle Academic Doodle Line-Art Layer -->
+                    <Canvas Width="458" Height="548" IsHitTestVisible="False" Opacity="0.55">
+                        <!-- Top-center-right small triangle/ruler -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 155,4 L 185,4 L 170,28 Z" />
+
+                        <!-- Top-Right Open Book -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 205,6 L 245,16 L 285,6 L 285,44 L 245,54 L 205,44 Z M 245,16 L 245,54" />
+
+                        <!-- Top-Right Graduation Cap -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 335,28 L 385,12 L 435,28 L 385,44 Z M 356,35 L 356,56 C 370,64 400,64 414,56 L 414,35" />
+
+                        <!-- Top-Right Atom -->
+                        <Ellipse Canvas.Left="288" Canvas.Top="78" Width="74" Height="26"
+                                 Stroke="#822939" StrokeThickness="1.4">
+                            <Ellipse.RenderTransform>
+                                <RotateTransform Angle="30" CenterX="37" CenterY="13" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse Canvas.Left="288" Canvas.Top="78" Width="74" Height="26"
+                                 Stroke="#822939" StrokeThickness="1.4">
+                            <Ellipse.RenderTransform>
+                                <RotateTransform Angle="-30" CenterX="37" CenterY="13" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse Canvas.Left="312" Canvas.Top="54" Width="26" Height="74"
+                                 Stroke="#822939" StrokeThickness="1.4" />
+                        <Ellipse Canvas.Left="321" Canvas.Top="87" Width="8" Height="8" Fill="#822939" />
+
+                        <!-- Top-Right Notebook Corner -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 412,62 L 456,78 L 444,116 L 400,100 Z" />
+
+                        <!-- Bottom-Left Atom -->
+                        <Ellipse Canvas.Left="-12" Canvas.Top="366" Width="68" Height="24"
+                                 Stroke="#822939" StrokeThickness="1.4">
+                            <Ellipse.RenderTransform>
+                                <RotateTransform Angle="32" CenterX="34" CenterY="12" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse Canvas.Left="-12" Canvas.Top="366" Width="68" Height="24"
+                                 Stroke="#822939" StrokeThickness="1.4">
+                            <Ellipse.RenderTransform>
+                                <RotateTransform Angle="-32" CenterX="34" CenterY="12" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse Canvas.Left="10" Canvas.Top="344" Width="24" Height="68"
+                                 Stroke="#822939" StrokeThickness="1.4" />
+                        <Ellipse Canvas.Left="18" Canvas.Top="374" Width="8" Height="8" Fill="#822939" />
+
+                        <!-- Bottom-Left Open Book 1 -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 54,398 L 92,410 L 126,400 L 126,442 L 92,452 L 54,438 Z M 92,410 L 92,452" />
+
+                        <!-- Bottom-Left Open Book 2 -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 98,434 L 136,446 L 170,436 L 170,478 L 136,488 L 98,474 Z M 136,446 L 136,488" />
+
+                        <!-- Bottom-Left Diamond -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 16,464 L 62,450 L 96,482 L 58,528 L 12,502 Z" />
+
+                        <!-- Bottom-Left 4-Point Sparkle -->
+                        <Path Stroke="#822939" StrokeThickness="1.5" StrokeLineCap="Round" StrokeJoin="Round"
+                              Data="M 204,486 L 218,510 L 242,520 L 218,530 L 204,550 L 190,530 L 166,520 L 190,510 Z" />
+
+                        <!-- Bottom-Left Atom 2 -->
+                        <Ellipse Canvas.Left="248" Canvas.Top="488" Width="70" Height="24"
+                                 Stroke="#822939" StrokeThickness="1.4">
+                            <Ellipse.RenderTransform>
+                                <RotateTransform Angle="30" CenterX="35" CenterY="12" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse Canvas.Left="248" Canvas.Top="488" Width="70" Height="24"
+                                 Stroke="#822939" StrokeThickness="1.4">
+                            <Ellipse.RenderTransform>
+                                <RotateTransform Angle="-30" CenterX="35" CenterY="12" />
+                            </Ellipse.RenderTransform>
+                        </Ellipse>
+                        <Ellipse Canvas.Left="271" Canvas.Top="465" Width="24" Height="70"
+                                 Stroke="#822939" StrokeThickness="1.4" />
+                        <Ellipse Canvas.Left="279" Canvas.Top="496" Width="8" Height="8" Fill="#822939" />
+                    </Canvas>
+
+                    <!-- Centered Brand Lockup -->
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="10" Margin="28,0">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="24" Margin="0,0,0,6">
+                            <!-- Graduation Cap Icon -->
+                            <Viewbox Width="78" Height="64">
+                                <Canvas Width="84" Height="68">
+                                    <Polygon Points="42,8 80,24 42,40 4,24" Fill="#DEB048" />
+                                    <Path Fill="#C99935" Data="M 19,33 L 42,43 L 65,33 L 65,49 C 54,56 30,56 19,49 Z" />
+                                    <Rectangle Canvas.Left="11" Canvas.Top="26" Width="4" Height="25" Fill="#DEB048" />
+                                    <Ellipse Canvas.Left="9" Canvas.Top="48" Width="8" Height="8" Fill="#DEB048" />
+                                </Canvas>
+                            </Viewbox>
+
+                            <!-- Calendar Icon -->
+                            <Viewbox Width="64" Height="64">
+                                <Canvas Width="68" Height="68">
+                                    <Border Canvas.Left="6" Canvas.Top="12" Width="56" Height="50" CornerRadius="7" Background="#DEB048" />
+                                    <Rectangle Canvas.Left="18" Canvas.Top="5" Width="6" Height="13" RadiusX="3" RadiusY="3" Fill="#DEB048" />
+                                    <Rectangle Canvas.Left="44" Canvas.Top="5" Width="6" Height="13" RadiusX="3" RadiusY="3" Fill="#DEB048" />
+                                    <Border Canvas.Left="12" Canvas.Top="26" Width="44" Height="30" CornerRadius="4" Background="#5A101D" />
+                                    <Rectangle Canvas.Left="18" Canvas.Top="32" Width="7" Height="6" RadiusX="1.5" RadiusY="1.5" Fill="#DEB048" />
+                                    <Rectangle Canvas.Left="30" Canvas.Top="32" Width="7" Height="6" RadiusX="1.5" RadiusY="1.5" Fill="#DEB048" />
+                                    <Rectangle Canvas.Left="42" Canvas.Top="32" Width="7" Height="6" RadiusX="1.5" RadiusY="1.5" Fill="#DEB048" />
+                                    <Rectangle Canvas.Left="18" Canvas.Top="43" Width="7" Height="6" RadiusX="1.5" RadiusY="1.5" Fill="#DEB048" />
+                                    <Rectangle Canvas.Left="30" Canvas.Top="43" Width="7" Height="6" RadiusX="1.5" RadiusY="1.5" Fill="#DEB048" />
+                                    <Rectangle Canvas.Left="42" Canvas.Top="43" Width="7" Height="6" RadiusX="1.5" RadiusY="1.5" Fill="#DEB048" />
+                                </Canvas>
+                            </Viewbox>
+                        </StackPanel>
+
+                        <TextBlock Text="STIVITY"
+                                   FontSize="44"
+                                   FontWeight="Bold"
+                                   Foreground="#DEB048"
+                                   HorizontalAlignment="Center"
+                                   LetterSpacing="2" />
+
+                        <TextBlock Text="The All-in-One UM Student&#x0a;Productivity Hub"
+                                   FontSize="17"
+                                   Foreground="#F5EFEF"
+                                   TextAlignment="Center"
+                                   LineHeight="24"
+                                   HorizontalAlignment="Center" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- RIGHT WHITE LOGIN FORM PANEL -->
+            <Grid Grid.Column="1" RowDefinitions="Auto,*,Auto" Background="White">
+                <!-- Top-Right Minimize & Close Controls -->
+                <Grid Grid.Row="0" Height="44" Background="Transparent" PointerPressed="WindowDragArea_PointerPressed">
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,6,14,0" Spacing="2">
+                        <Button Content="—" Width="34" Height="28" Background="Transparent" BorderThickness="0"
+                                Foreground="#222222" FontSize="14" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
+                                Click="BtnMinimize_Click" />
+                        <Button Content="✕" Width="34" Height="28" Background="Transparent" BorderThickness="0"
+                                Foreground="#222222" FontSize="14" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
+                                Click="BtnClose_Click" />
+                    </StackPanel>
+                </Grid>
+
+                <!-- Centered Form Stack -->
+                <StackPanel Grid.Row="1" VerticalAlignment="Center" Margin="56,0,56,8" Spacing="9">
+                    <TextBlock Text="Student Login"
+                               FontSize="30"
+                               FontWeight="Bold"
+                               Foreground="#181818"
+                               HorizontalAlignment="Center"
+                               Margin="0,0,0,12" />
+
+                    <TextBlock Text="Student ID:" FontSize="14" FontWeight="SemiBold" Foreground="#202020" />
+                    <TextBox x:Name="TxtStudentId"
+                             Watermark="e.g., 543210"
+                             Height="42"
+                             CornerRadius="21"
+                             BorderBrush="#2E2E2E"
+                             BorderThickness="1.35"
+                             Background="White"
+                             Foreground="#181818"
+                             Padding="18,0"
+                             FontSize="14"
+                             VerticalContentAlignment="Center" />
+
+                    <TextBlock Text="Password:" FontSize="14" FontWeight="SemiBold" Foreground="#202020" Margin="0,5,0,0" />
+                    <TextBox x:Name="TxtPassword"
+                             Watermark="Enter your password"
+                             PasswordChar="•"
+                             Height="42"
+                             CornerRadius="21"
+                             BorderBrush="#2E2E2E"
+                             BorderThickness="1.35"
+                             Background="White"
+                             Foreground="#181818"
+                             Padding="18,0"
+                             FontSize="14"
+                             VerticalContentAlignment="Center" />
+
+                    <!-- Show Password + Forgot Password? -->
+                    <Grid ColumnDefinitions="*,Auto" Margin="2,4,2,8">
+                        <CheckBox x:Name="ChkShowPassword"
+                                  Content="Show Password"
+                                  FontSize="13.5"
+                                  Foreground="#222222"
+                                  IsCheckedChanged="ChkShowPassword_Changed" />
+
+                        <Button Grid.Column="1"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                Padding="0"
+                                Cursor="Hand"
+                                VerticalAlignment="Center"
+                                Click="BtnForgotPassword_Click">
+                            <TextBlock Text="Forgot Password?"
+                                       FontSize="13.5"
+                                       Foreground="#2B2B2B"
+                                       TextDecorations="Underline" />
+                        </Button>
+                    </Grid>
+
+                    <!-- Sign In Button -->
+                    <Button Content="Sign In"
+                            Background="#5A101D"
+                            Foreground="White"
+                            FontWeight="SemiBold"
+                            FontSize="15.5"
+                            Height="44"
+                            CornerRadius="22"
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                            VerticalContentAlignment="Center"
+                            Click="BtnSignIn_Click" />
+
+                    <!-- Create Account Row -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="5" Margin="0,12,0,0">
+                        <TextBlock Text="Don't have an account?" FontSize="14" Foreground="#222222" VerticalAlignment="Center" />
+                        <Button Background="Transparent" BorderThickness="0" Padding="0" Cursor="Hand" Click="BtnCreateAccount_Click">
+                            <TextBlock Text="Create one here"
+                                       FontSize="14"
+                                       FontWeight="Bold"
+                                       Foreground="#4A0E19"
+                                       TextDecorations="Underline" />
+                        </Button>
+                    </StackPanel>
+                </StackPanel>
+
+                <!-- Sample Account Footer -->
+                <TextBlock Grid.Row="2"
+                           Text="Sample Account: 543210 | Pass: stivity123"
+                           FontSize="12.5"
+                           Foreground="#6A6A6A"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,22" />
+            </Grid>
+        </Grid>
+    </Border>
+</Window>
