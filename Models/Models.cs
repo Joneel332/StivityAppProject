@@ -15,10 +15,10 @@ namespace Stivity.Models
         public int TodoID { get; set; }
         public int StudentID { get; set; }
         public string TaskName { get; set; } = string.Empty;
-        public DateTime DueDate { get; set; } = DateTime.Today;
-        public string Priority { get; set; } = "High";
+        public DateTime DueDate { get; set; }
+        public string Priority { get; set; } = string.Empty;
         public bool IsCompleted { get; set; }
-        public string SaveStatus { get; set; } = "Unsaved";
+        public string SaveStatus { get; set; } = string.Empty;
     }
 
     public class ClassScheduleItem
@@ -28,25 +28,21 @@ namespace Stivity.Models
         public string SubjectName { get; set; } = string.Empty;
         public string RoomNumber { get; set; } = string.Empty;
         public string InstructorName { get; set; } = string.Empty;
-        public string DayOfWeek { get; set; } = "Monday";
-        public string StartTime { get; set; } = "1:00 PM";
-        public string EndTime { get; set; } = "2:30 PM";
-        public string ColorHex { get; set; } = "#5B131E";
-        public string SaveStatus { get; set; } = "Unsaved";
+        public string DayOfWeek { get; set; } = string.Empty;
+        public string StartTime { get; set; } = string.Empty;
+        public string EndTime { get; set; } = string.Empty;
+        public string ColorHex { get; set; } = string.Empty;
+        public string SaveStatus { get; set; } = string.Empty;
     }
 
     public class BudgetEntry
     {
         public int BudgetID { get; set; }
         public int StudentID { get; set; }
-        public DateTime EntryDate { get; set; } = DateTime.Today;
+        public DateTime EntryDate { get; set; }
         public string Description { get; set; } = string.Empty;
-        public string Category { get; set; } = "Allowance";
+        public string Category { get; set; } = string.Empty;
         public decimal Amount { get; set; }
-        public string SaveStatus { get; set; } = "Unsaved";
-
-        public string DisplayAmount => Category == "Expenses"
-            ? $"-₱{Math.Abs(Amount):#,##0.00}"
-            : $"₱{Math.Abs(Amount):#,##0.00}";
+        public string SaveStatus { get; set; } = string.Empty;
     }
 }

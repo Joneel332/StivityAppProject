@@ -6,6 +6,12 @@
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+    
+    <!-- Application Metadata -->
+    <AssemblyName>Stivity</AssemblyName>
+    <RootNamespace>Stivity</RootNamespace>
+    <Authors>Jerryme S. Tohoy</Authors>
+    <Description>Stivity: The All-in-One UM Student Productivity Hub</Description>
   </PropertyGroup>
 
   <ItemGroup>
